@@ -1,0 +1,27 @@
+[global]
+    # Font & Layout
+    font = JetBrainsMono Nerd Font 10
+    width = 300
+    height = 150
+    offset = 20x20
+    origin = top-right
+
+    # Border & Corner (Biar gak kaku)
+    frame_width = 2
+    corner_radius = 10
+
+    # Warna & Transparansi
+    # Ganti sesuai warna wallpaper lo biar matching!
+    background = "#1e1e2e"
+    foreground = "#cdd6f4"
+    frame_color = "#89b4fa"
+
+    # Padding
+    padding = 12
+    horizontal_padding = 12
+
+    # Progress Bar (Buat volume/brightness)
+    progress_bar = true
+    progress_bar_height = 8
+    progress_bar_frame_width = 1
+    progress_bar_corner_radius = 5
