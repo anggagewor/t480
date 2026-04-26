@@ -1,0 +1,8 @@
+{
+
+    "hyprland/window": {
+        "format": " 󰣖 {title}",
+        "max-length": 25,
+        "separate-outputs": true
+    }
+}

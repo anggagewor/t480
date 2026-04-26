@@ -1,0 +1,22 @@
+{
+    "hyprland/workspaces": {
+        "output": ["eDP-1"],
+        "disable-scroll": true,
+        "all-outputs": false,
+        "on-click": "activate",
+        "format": "{icon}",
+        "persistent-workspaces": {
+            "eDP-1": [1,2,3,4,5],
+        },
+        "format-icons": {
+            "1": "󰈹",
+            "2": "",
+            "3": "󰭹",
+            "4": "󰉋",
+            "5": "󰚀",
+            "urgent": "",
+            "focused": "",
+            "default": ""
+        }
+    }
+}

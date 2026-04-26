@@ -1,0 +1,8 @@
+{
+    "custom/fan": {
+        "exec": "sensors | grep 'fan1' | cut -d ':' -f2 | tr -d ' '",
+        "interval": 5,
+        "format": "󰈐 {}",
+        "tooltip": false
+    }
+}

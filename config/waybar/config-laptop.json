@@ -6,7 +6,22 @@
     "margin-top": 6,
     "margin-left": 10,
     "margin-right": 10,
+    "include": [
+        "~/.config/waybar/modules/tray.json",
+        "~/.config/waybar/modules/temperature.json",
+        "~/.config/waybar/modules/fan.json",
+        "~/.config/waybar/modules/pulseaudio.json",
+        "~/.config/waybar/modules/backlight.json",
+        "~/.config/waybar/modules/battery.json",
+        "~/.config/waybar/modules/memory.json",
+        "~/.config/waybar/modules/cpu.json",
+        "~/.config/waybar/modules/network.json",
+        "~/.config/waybar/modules/clock.json",
+        "~/.config/waybar/modules/window.json",
+        "~/.config/waybar/modules/tray.json",
+        "~/.config/waybar/modules/eDP1.json",
 
+    ],
     "modules-left": [
         "hyprland/workspaces",
         "hyprland/window"
@@ -19,85 +34,10 @@
         "network",
         "cpu",
         "memory",
+        "custom/fan",
+        "temperature",
         "group/batteries",
         "backlight",
         "pulseaudio"
-    ],
-    "hyprland/workspaces": {
-        "output": ["eDP-1"],
-        "disable-scroll": true,
-        "all-outputs": false,
-        "on-click": "activate",
-        "format": "{icon}",
-        "persistent-workspaces": {
-            "eDP-1": [1,2,3,4,5],
-        },
-        "format-icons": {
-            "1": "󰈹",
-            "2": "",
-            "3": "󰭹",
-            "4": "󰉋",
-            "5": "󰚀",
-            "urgent": "",
-            "focused": "",
-            "default": ""
-        }
-    },
-
-    "hyprland/window": {
-        "format": " 󰣖 {title}",
-        "max-length": 25,
-        "separate-outputs": true
-    },
-
-    "clock": {
-        "format": "  {:%H:%M}",
-        "format-alt": "󰃭  {:%A, %d %B %Y}",
-        "tooltip-format": "<tt><small>{calendar}</small></tt>"
-    },
-
-    "network": {
-        "format-wifi": "  {essid}",
-        "format-ethernet": "󰈀 Wired",
-        "format-disconnected": "󰖪",
-        "on-click": "nm-connection-editor"
-    },
-
-    "cpu": { "format": " {usage}%" },
-
-    "memory": { "format": " {used:0.1f}G" },
-
-    "group/batteries": {
-        "orientation": "horizontal",
-        "modules": ["battery#bat0", "battery#bat1"]
-    },
-
-    "battery#bat0": {
-        "bat": "BAT0",
-        "format": "{icon}0 {capacity}%",
-        "format-icons": ["", "", "", "", ""]
-    },
-
-    "battery#bat1": {
-        "bat": "BAT1",
-        "format": "{icon}1 {capacity}%",
-        "format-icons": ["", "", "", "", ""]
-    },
-
-    "backlight": {
-        "device": "intel_backlight",
-        "format": "{icon} {percent}%",
-        "format-icons": ["", "", "", "", "", "", "", "", ""],
-        "on-scroll-up": "brightnessctl set 1%+",
-        "on-scroll-down": "brightnessctl set 1%- "
-    },
-
-    "pulseaudio": {
-        "format": "{icon} {volume}%",
-        "format-muted": "󰝟",
-        "format-icons": { "default": ["", "", ""] },
-        "on-click": "pavucontrol"
-    },
-
-    "tray": { "icon-size": 18, "spacing": 10 }
+    ]
 }
