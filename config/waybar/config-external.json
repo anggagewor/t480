@@ -7,6 +7,7 @@
     "margin-left": 10,
     "margin-right": 10,
     "include": [
+        "~/.config/waybar/modules/launcher.json",
         "~/.config/waybar/modules/tray.json",
         "~/.config/waybar/modules/temperature.json",
         "~/.config/waybar/modules/fan.json",
@@ -23,6 +24,7 @@
 
     ],
     "modules-left": [
+        "custom/launcher",
         "hyprland/workspaces",
         "hyprland/window"
     ],
